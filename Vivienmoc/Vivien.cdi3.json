@@ -1,0 +1,281 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "Angle X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "Angle Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "Angle Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "EyeL Open"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "EyeR Open"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "EyeL Smile"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "EyeR Smile"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "Eyeball X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "Eyeball Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "nogaLY"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "nogaLX"
+		},
+		{
+			"Id": "Param",
+			"GroupId": "",
+			"Name": "nogaLZ"
+		},
+		{
+			"Id": "Param9",
+			"GroupId": "",
+			"Name": "nogaRY"
+		},
+		{
+			"Id": "Param10",
+			"GroupId": "",
+			"Name": "nogaRX"
+		},
+		{
+			"Id": "Param8",
+			"GroupId": "",
+			"Name": "nogaRZ"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "BrowR Y"
+		},
+		{
+			"Id": "Param2",
+			"GroupId": "",
+			"Name": "rukaRZ"
+		},
+		{
+			"Id": "Param5",
+			"GroupId": "",
+			"Name": "rukaL1"
+		},
+		{
+			"Id": "Param6",
+			"GroupId": "",
+			"Name": "rukaL2"
+		},
+		{
+			"Id": "Param7",
+			"GroupId": "",
+			"Name": "rukaL3"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "BrowR X"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "BrowL Angle"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "BrowR Angle"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "BrowL Form"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "BrowR Form"
+		},
+		{
+			"Id": "Param3",
+			"GroupId": "",
+			"Name": "pal1"
+		},
+		{
+			"Id": "Param4",
+			"GroupId": "",
+			"Name": "pal2"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "Mouth Form"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "Mouth Open"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "Cheek"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "Body X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "Body Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "Body Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "Breath"
+		},
+		{
+			"Id": "Param11",
+			"GroupId": "",
+			"Name": "podfiz"
+		},
+		{
+			"Id": "Param12",
+			"GroupId": "",
+			"Name": "podfiz2"
+		},
+		{
+			"Id": "Param13",
+			"GroupId": "",
+			"Name": "volfiz1"
+		},
+		{
+			"Id": "Param14",
+			"GroupId": "",
+			"Name": "fizvol2"
+		},
+		{
+			"Id": "Param15",
+			"GroupId": "",
+			"Name": "fizvo;Y"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "Папка 16"
+		},
+		{
+			"Id": "Part2",
+			"Name": "Папка 15"
+		},
+		{
+			"Id": "Part3",
+			"Name": "Папка 14"
+		},
+		{
+			"Id": "Part10",
+			"Name": "Папка 7"
+		},
+		{
+			"Id": "Part11",
+			"Name": "Папка 6"
+		},
+		{
+			"Id": "Part12",
+			"Name": "Папка 5"
+		},
+		{
+			"Id": "Part13",
+			"Name": "Папка 4"
+		},
+		{
+			"Id": "Part14",
+			"Name": "Папка 3"
+		},
+		{
+			"Id": "Part15",
+			"Name": "Папка 2"
+		},
+		{
+			"Id": "Part16",
+			"Name": "Папка 1"
+		},
+		{
+			"Id": "Part4",
+			"Name": "Папка 13"
+		},
+		{
+			"Id": "Part5",
+			"Name": "Папка 12"
+		},
+		{
+			"Id": "Part6",
+			"Name": "Папка 11"
+		},
+		{
+			"Id": "Part7",
+			"Name": "Папка 10"
+		},
+		{
+			"Id": "Part9",
+			"Name": "Папка 8"
+		}
+	],
+	"CombinedParameters": [
+		[
+			"ParamAngleX",
+			"ParamAngleY"
+		],
+		[
+			"ParamEyeBallX",
+			"ParamEyeBallY"
+		],
+		[
+			"ParamBrowLY",
+			"ParamBrowLX"
+		],
+		[
+			"Param9",
+			"Param10"
+		]
+	]
+}
